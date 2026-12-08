@@ -1,0 +1,213 @@
+package androidx.transition;
+
+import android.graphics.Matrix;
+import android.graphics.Path;
+
+/*  JADX ERROR: NullPointerException in pass: ProcessKotlinInternals
+    java.lang.NullPointerException: Cannot invoke "java.util.List.iterator()" because the return value of "jadx.core.dex.nodes.MethodNode.getBasicBlocks()" is null
+    	at jadx.core.dex.visitors.kotlin.ProcessKotlinInternals.processMth(ProcessKotlinInternals.java:93)
+    	at jadx.core.dex.visitors.kotlin.ProcessKotlinInternals.visit(ProcessKotlinInternals.java:84)
+    */
+/* loaded from: classes.dex */
+public class PatternPathMotion extends PathMotion {
+    private Path mOriginalPatternPath;
+    private final Path mPatternPath;
+    private final Matrix mTempMatrix;
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition > limit: (1360044061 > 10664496) in method: androidx.transition.PatternPathMotion.<init>():void, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition > limit: (1360044061 > 10664496)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    public PatternPathMotion() {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition > limit: (1360044061 > 10664496) in method: androidx.transition.PatternPathMotion.<init>():void, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.transition.PatternPathMotion.<init>():void");
+    }
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition > limit: (1244884609 > 10664496) in method: androidx.transition.PatternPathMotion.<init>(android.content.Context, android.util.AttributeSet):void, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition > limit: (1244884609 > 10664496)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    public PatternPathMotion(android.content.Context r1, android.util.AttributeSet r2) {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition > limit: (1244884609 > 10664496) in method: androidx.transition.PatternPathMotion.<init>(android.content.Context, android.util.AttributeSet):void, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.transition.PatternPathMotion.<init>(android.content.Context, android.util.AttributeSet):void");
+    }
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition > limit: (2005430090 > 10664496) in method: androidx.transition.PatternPathMotion.<init>(android.graphics.Path):void, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition > limit: (2005430090 > 10664496)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    public PatternPathMotion(android.graphics.Path r1) {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition > limit: (2005430090 > 10664496) in method: androidx.transition.PatternPathMotion.<init>(android.graphics.Path):void, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.transition.PatternPathMotion.<init>(android.graphics.Path):void");
+    }
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition > limit: (370814836 > 10664496) in method: androidx.transition.PatternPathMotion.distance(float, float):float, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition > limit: (370814836 > 10664496)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    private static float distance(float r0, float r1) {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition > limit: (370814836 > 10664496) in method: androidx.transition.PatternPathMotion.distance(float, float):float, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.transition.PatternPathMotion.distance(float, float):float");
+    }
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition < 0: (-639910799 < 0) in method: androidx.transition.PatternPathMotion.getPath(float, float, float, float):android.graphics.Path, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition < 0: (-639910799 < 0)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    @Override // androidx.transition.PathMotion
+    public android.graphics.Path getPath(float r1, float r2, float r3, float r4) {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition < 0: (-639910799 < 0) in method: androidx.transition.PatternPathMotion.getPath(float, float, float, float):android.graphics.Path, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.transition.PatternPathMotion.getPath(float, float, float, float):android.graphics.Path");
+    }
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition < 0: (-712009479 < 0) in method: androidx.transition.PatternPathMotion.getPatternPath():android.graphics.Path, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition < 0: (-712009479 < 0)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    public android.graphics.Path getPatternPath() {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition < 0: (-712009479 < 0) in method: androidx.transition.PatternPathMotion.getPatternPath():android.graphics.Path, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.transition.PatternPathMotion.getPatternPath():android.graphics.Path");
+    }
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition < 0: (-1086793810 < 0) in method: androidx.transition.PatternPathMotion.setPatternPath(android.graphics.Path):void, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition < 0: (-1086793810 < 0)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    public void setPatternPath(android.graphics.Path r1) {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition < 0: (-1086793810 < 0) in method: androidx.transition.PatternPathMotion.setPatternPath(android.graphics.Path):void, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.transition.PatternPathMotion.setPatternPath(android.graphics.Path):void");
+    }
+}

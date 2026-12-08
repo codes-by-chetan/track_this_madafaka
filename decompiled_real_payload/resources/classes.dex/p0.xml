@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:id="0x7f080149"
+    android:paddingTop="0x7f060287"
+    android:paddingBottom="0x7f060285"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+        <com.google.android.material.button.MaterialButton
+            android:gravity="start|center_vertical"
+            android:layout_gravity="start"
+            android:id="0x7f08014a"
+            android:layout_width="wrap_content"
+            android:layout_height="0x7f060286"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            app:icon="0x7f07014b"
+            app:iconGravity="0x4"
+            app:iconPadding="4dp"
+            style="?unknown_attr_ref: 7f030302"/>
+    </FrameLayout>
+    <com.google.android.material.button.MaterialButton
+        android:gravity="center"
+        android:id="0x7f08014c"
+        android:layout_width="0x7f0602bc"
+        android:layout_height="0x7f060286"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:contentDescription="0x7f100089"
+        app:icon="0x7f070149"
+        style="?unknown_attr_ref: 7f0302ff"/>
+    <com.google.android.material.button.MaterialButton
+        android:gravity="center"
+        android:id="0x7f08014b"
+        android:layout_width="0x7f0602bc"
+        android:layout_height="0x7f060286"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:contentDescription="0x7f100088"
+        app:icon="0x7f070148"
+        style="?unknown_attr_ref: 7f0302ff"/>
+</LinearLayout>

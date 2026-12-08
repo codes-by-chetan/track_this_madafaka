@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="#ffffff"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <View
+        android:id="0x7f080242"
+        android:background="#ffffff"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"/>
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="0x7f08012a"
+            android:layout_width="240dp"
+            android:layout_height="240dp"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="false"
+            app:lottie_rawRes="0x7f0f0001"/>
+        <TextView
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#2e7d32"
+            android:id="0x7f080233"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Payment Successful"/>
+        <TextView
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:id="0x7f080231"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="₹1.00"/>
+        <TextView
+            android:textSize="13sp"
+            android:textColor="#757575"
+            android:id="0x7f080232"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text=""/>
+    </LinearLayout>
+</LinearLayout>

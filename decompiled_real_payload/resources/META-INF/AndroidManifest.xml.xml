@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.internal.CheckableImageButton xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="end|center_vertical"
+    android:id="0x7f08020a"
+    android:background="?unknown_attr_ref: 7f030003"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:minWidth="0x7f0602bc"
+    android:minHeight="0x7f0602bc"
+    android:layout_marginStart="0x7f0602fb"/>

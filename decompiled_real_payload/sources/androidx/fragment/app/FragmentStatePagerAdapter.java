@@ -1,0 +1,317 @@
+package androidx.fragment.app;
+
+import androidx.fragment.app.Fragment;
+import androidx.viewpager.widget.PagerAdapter;
+import java.util.ArrayList;
+
+/*  JADX ERROR: NullPointerException in pass: ProcessKotlinInternals
+    java.lang.NullPointerException
+    */
+@Deprecated
+/* loaded from: classes.dex */
+public abstract class FragmentStatePagerAdapter extends PagerAdapter {
+    public static final int BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT = 1;
+
+    @Deprecated
+    public static final int BEHAVIOR_SET_USER_VISIBLE_HINT = 0;
+    private static final boolean DEBUG = false;
+    private static final String TAG = "FragmentStatePagerAdapt";
+    private final int mBehavior;
+    private FragmentTransaction mCurTransaction;
+    private Fragment mCurrentPrimaryItem;
+    private boolean mExecutingFinishUpdate;
+    private final FragmentManager mFragmentManager;
+    private ArrayList<Fragment> mFragments;
+    private ArrayList<Fragment.SavedState> mSavedState;
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition < 0: (-2054819580 < 0) in method: androidx.fragment.app.FragmentStatePagerAdapter.<init>(androidx.fragment.app.FragmentManager):void, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition < 0: (-2054819580 < 0)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    @java.lang.Deprecated
+    public FragmentStatePagerAdapter(androidx.fragment.app.FragmentManager r1) {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition < 0: (-2054819580 < 0) in method: androidx.fragment.app.FragmentStatePagerAdapter.<init>(androidx.fragment.app.FragmentManager):void, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.fragment.app.FragmentStatePagerAdapter.<init>(androidx.fragment.app.FragmentManager):void");
+    }
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition > limit: (1055951388 > 10664496) in method: androidx.fragment.app.FragmentStatePagerAdapter.<init>(androidx.fragment.app.FragmentManager, int):void, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition > limit: (1055951388 > 10664496)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    public FragmentStatePagerAdapter(androidx.fragment.app.FragmentManager r1, int r2) {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition > limit: (1055951388 > 10664496) in method: androidx.fragment.app.FragmentStatePagerAdapter.<init>(androidx.fragment.app.FragmentManager, int):void, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.fragment.app.FragmentStatePagerAdapter.<init>(androidx.fragment.app.FragmentManager, int):void");
+    }
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition < 0: (-1251128636 < 0) in method: androidx.fragment.app.FragmentStatePagerAdapter.destroyItem(android.view.ViewGroup, int, java.lang.Object):void, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition < 0: (-1251128636 < 0)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    @Override // androidx.viewpager.widget.PagerAdapter
+    public void destroyItem(android.view.ViewGroup r1, int r2, java.lang.Object r3) {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition < 0: (-1251128636 < 0) in method: androidx.fragment.app.FragmentStatePagerAdapter.destroyItem(android.view.ViewGroup, int, java.lang.Object):void, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.fragment.app.FragmentStatePagerAdapter.destroyItem(android.view.ViewGroup, int, java.lang.Object):void");
+    }
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition < 0: (-1275175799 < 0) in method: androidx.fragment.app.FragmentStatePagerAdapter.finishUpdate(android.view.ViewGroup):void, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition < 0: (-1275175799 < 0)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    @Override // androidx.viewpager.widget.PagerAdapter
+    public void finishUpdate(android.view.ViewGroup r1) {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition < 0: (-1275175799 < 0) in method: androidx.fragment.app.FragmentStatePagerAdapter.finishUpdate(android.view.ViewGroup):void, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.fragment.app.FragmentStatePagerAdapter.finishUpdate(android.view.ViewGroup):void");
+    }
+
+    public abstract Fragment getItem(int i);
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition > limit: (445795658 > 10664496) in method: androidx.fragment.app.FragmentStatePagerAdapter.instantiateItem(android.view.ViewGroup, int):java.lang.Object, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition > limit: (445795658 > 10664496)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    @Override // androidx.viewpager.widget.PagerAdapter
+    public java.lang.Object instantiateItem(android.view.ViewGroup r1, int r2) {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition > limit: (445795658 > 10664496) in method: androidx.fragment.app.FragmentStatePagerAdapter.instantiateItem(android.view.ViewGroup, int):java.lang.Object, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.fragment.app.FragmentStatePagerAdapter.instantiateItem(android.view.ViewGroup, int):java.lang.Object");
+    }
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition > limit: (277573459 > 10664496) in method: androidx.fragment.app.FragmentStatePagerAdapter.isViewFromObject(android.view.View, java.lang.Object):boolean, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition > limit: (277573459 > 10664496)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    @Override // androidx.viewpager.widget.PagerAdapter
+    public boolean isViewFromObject(android.view.View r1, java.lang.Object r2) {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition > limit: (277573459 > 10664496) in method: androidx.fragment.app.FragmentStatePagerAdapter.isViewFromObject(android.view.View, java.lang.Object):boolean, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.fragment.app.FragmentStatePagerAdapter.isViewFromObject(android.view.View, java.lang.Object):boolean");
+    }
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition < 0: (-1329067418 < 0) in method: androidx.fragment.app.FragmentStatePagerAdapter.restoreState(android.os.Parcelable, java.lang.ClassLoader):void, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition < 0: (-1329067418 < 0)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    @Override // androidx.viewpager.widget.PagerAdapter
+    public void restoreState(android.os.Parcelable r1, java.lang.ClassLoader r2) {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition < 0: (-1329067418 < 0) in method: androidx.fragment.app.FragmentStatePagerAdapter.restoreState(android.os.Parcelable, java.lang.ClassLoader):void, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.fragment.app.FragmentStatePagerAdapter.restoreState(android.os.Parcelable, java.lang.ClassLoader):void");
+    }
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition > limit: (592621162 > 10664496) in method: androidx.fragment.app.FragmentStatePagerAdapter.saveState():android.os.Parcelable, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition > limit: (592621162 > 10664496)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    @Override // androidx.viewpager.widget.PagerAdapter
+    public android.os.Parcelable saveState() {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition > limit: (592621162 > 10664496) in method: androidx.fragment.app.FragmentStatePagerAdapter.saveState():android.os.Parcelable, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.fragment.app.FragmentStatePagerAdapter.saveState():android.os.Parcelable");
+    }
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition > limit: (1068433028 > 10664496) in method: androidx.fragment.app.FragmentStatePagerAdapter.setPrimaryItem(android.view.ViewGroup, int, java.lang.Object):void, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition > limit: (1068433028 > 10664496)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    @Override // androidx.viewpager.widget.PagerAdapter
+    public void setPrimaryItem(android.view.ViewGroup r1, int r2, java.lang.Object r3) {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition > limit: (1068433028 > 10664496) in method: androidx.fragment.app.FragmentStatePagerAdapter.setPrimaryItem(android.view.ViewGroup, int, java.lang.Object):void, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.fragment.app.FragmentStatePagerAdapter.setPrimaryItem(android.view.ViewGroup, int, java.lang.Object):void");
+    }
+
+    /*  JADX ERROR: Method load error
+        jadx.core.utils.exceptions.DecodeException: Load method exception: IllegalArgumentException: newPosition < 0: (-1160106282 < 0) in method: androidx.fragment.app.FragmentStatePagerAdapter.startUpdate(android.view.ViewGroup):void, file: classes.dex
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:167)
+        	at jadx.core.dex.nodes.ClassNode.load(ClassNode.java:445)
+        	at jadx.core.ProcessClass.process(ProcessClass.java:69)
+        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:117)
+        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:402)
+        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:390)
+        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:340)
+        Caused by: java.lang.IllegalArgumentException: newPosition < 0: (-1160106282 < 0)
+        	at java.base/java.nio.Buffer.createPositionException(Unknown Source)
+        	at java.base/java.nio.Buffer.position(Unknown Source)
+        	at java.base/java.nio.ByteBuffer.position(Unknown Source)
+        	at jadx.plugins.input.dex.sections.SectionReader.skip(SectionReader.java:92)
+        	at jadx.plugins.input.dex.insns.DexInsnFormat$30.skip(DexInsnFormat.java:358)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.skip(DexCodeReader.java:105)
+        	at jadx.plugins.input.dex.sections.DexCodeReader.visitInstructions(DexCodeReader.java:89)
+        	at jadx.core.dex.instructions.InsnDecoder.process(InsnDecoder.java:46)
+        	at jadx.core.dex.nodes.MethodNode.load(MethodNode.java:157)
+        	... 6 more
+        */
+    @Override // androidx.viewpager.widget.PagerAdapter
+    public void startUpdate(android.view.ViewGroup r1) {
+        /*
+        // Can't load method instructions: Load method exception: IllegalArgumentException: newPosition < 0: (-1160106282 < 0) in method: androidx.fragment.app.FragmentStatePagerAdapter.startUpdate(android.view.ViewGroup):void, file: classes.dex
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.fragment.app.FragmentStatePagerAdapter.startUpdate(android.view.ViewGroup):void");
+    }
+}

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingBottom="2dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:accessibilityPaneTitle="0x7f100077">
+    <TextView
+        android:id="0x7f0800f8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="0x7f100077"
+        android:importantForAccessibility="no"
+        android:layout_marginStart="24dp"
+        app:layout_constraintStart_toStartOf="0"
+        app:layout_constraintTop_toTopOf="0"
+        style="?unknown_attr_ref: 7f030319"/>
+    <com.google.android.material.timepicker.TimePickerView
+        android:id="0x7f080142"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="24dp"
+        android:layout_marginTop="0x7f060220"
+        android:layout_marginRight="24dp"
+        android:layout_marginBottom="0x7f06021f"
+        app:layout_constraintBottom_toTopOf="0x7f080140"
+        app:layout_constraintEnd_toEndOf="0"
+        app:layout_constraintStart_toStartOf="0"
+        app:layout_constraintTop_toTopOf="0"/>
+    <ViewStub
+        android:id="0x7f08013d"
+        android:layout="0x7f0b004b"
+        android:inflatedId="0x7f08013d"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="24dp"
+        android:layout_marginTop="44dp"
+        android:layout_marginRight="24dp"
+        android:layout_marginBottom="0x7f06021f"
+        app:layout_constraintBottom_toTopOf="0x7f080140"
+        app:layout_constraintEnd_toEndOf="0"
+        app:layout_constraintStart_toStartOf="0"
+        app:layout_constraintTop_toTopOf="0"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="0x7f080140"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        app:layout_constraintBottom_toBottomOf="0"
+        app:layout_constraintStart_toStartOf="0"
+        style="?unknown_attr_ref: 7f030235"/>
+    <Button
+        android:id="0x7f08013e"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:minWidth="72dp"
+        android:text="0x7f1000b5"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintEnd_toStartOf="0x7f080141"
+        app:layout_constraintTop_toTopOf="0x7f080140"
+        style="?unknown_attr_ref: 7f030077"/>
+    <Button
+        android:id="0x7f080141"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:minWidth="64dp"
+        android:text="0x7f1000b6"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintEnd_toEndOf="0"
+        app:layout_constraintTop_toTopOf="0x7f080140"
+        style="?unknown_attr_ref: 7f030077"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

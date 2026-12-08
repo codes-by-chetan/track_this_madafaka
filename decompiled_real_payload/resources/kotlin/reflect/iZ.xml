@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View
+        android:id="0x7f080185"
+        android:background="?unknown_attr_ref: 7f0303bf"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0"/>
+    <com.google.android.material.internal.ClippableRoundedCornerLayout
+        android:id="0x7f080184"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="0x7f08017d"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <View
+                android:id="0x7f080187"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+            <FrameLayout
+                android:id="0x7f080183"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+            <FrameLayout
+                android:id="0x7f080189"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <com.google.android.material.appbar.MaterialToolbar
+                    android:layout_gravity="end"
+                    android:id="0x7f080181"
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:navigationIcon="@null"
+                    style="?unknown_attr_ref: 7f030314"/>
+                <com.google.android.material.appbar.MaterialToolbar
+                    android:id="0x7f080188"
+                    android:clipChildren="false"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:navigationContentDescription="0x7f1000c4"
+                    style="?unknown_attr_ref: 7f030314">
+                    <LinearLayout
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="?unknown_attr_ref: 7f030313">
+                        <TextView
+                            android:id="0x7f080186"
+                            android:visibility="gone"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            style="?unknown_attr_ref: 7f030311"/>
+                        <EditText
+                            android:id="0x7f080182"
+                            android:background="@null"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:inputType="textNoSuggestions"
+                            android:imeOptions="flagNoExtractUi|actionSearch"
+                            android:textDirection="firstStrong"
+                            android:importantForAutofill="no"/>
+                        <ImageButton
+                            android:id="0x7f08017e"
+                            android:background="?unknown_attr_ref: 7f030003"
+                            android:padding="16dp"
+                            android:visibility="gone"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:contentDescription="0x7f1000c3"
+                            app:srcCompat="0x7f070104"/>
+                    </LinearLayout>
+                </com.google.android.material.appbar.MaterialToolbar>
+            </FrameLayout>
+            <View
+                android:id="0x7f080180"
+                android:background="?unknown_attr_ref: 7f030113"
+                android:layout_width="match_parent"
+                android:layout_height="0x7f0601db"/>
+            <com.google.android.material.internal.TouchObserverFrameLayout
+                android:id="0x7f08017f"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+        </LinearLayout>
+    </com.google.android.material.internal.ClippableRoundedCornerLayout>
+</merge>

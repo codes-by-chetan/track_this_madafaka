@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="0x7f080219"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:id="0x7f080216"
+        style="?unknown_attr_ref: 7f0302ef">
+        <ImageView
+            android:id="@android:id/icon"
+            style="?unknown_attr_ref: 7f0302ee"/>
+        <androidx.appcompat.widget.DialogTitle
+            android:id="0x7f080049"
+            style="?unknown_attr_ref: 7f0302f0"/>
+    </LinearLayout>
+    <android.widget.Space
+        android:id="0x7f080215"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="0x7f0600a3"/>
+</LinearLayout>

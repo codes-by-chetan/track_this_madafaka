@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="0x7f07015d">
+    <target
+        android:name="0x7f10007b"
+        android:animation="0x7f070015"/>
+    <target
+        android:name="0x7f10007b"
+        android:animation="0x7f070016"/>
+    <target
+        android:name="0x7f10007d"
+        android:animation="0x7f070017"/>
+</animated-vector>

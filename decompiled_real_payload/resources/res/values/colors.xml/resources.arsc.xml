@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="0x7f06002d"
+    android:insetRight="0x7f06002d"
+    android:insetTop="0x7f06002e"
+    android:insetBottom="0x7f06002c">
+    <selector>
+        <item android:state_enabled="false">
+            <nine-patch
+                android:src="0x7f070077"
+                android:tint="?unknown_attr_ref: 7f0300fb"
+                android:alpha="?android:attr/disabledAlpha"/>
+        </item>
+        <item
+            android:state_focused="false"
+            android:state_pressed="false">
+            <nine-patch
+                android:src="0x7f070077"
+                android:tint="?unknown_attr_ref: 7f0300fb"/>
+        </item>
+        <item>
+            <nine-patch
+                android:src="0x7f070076"
+                android:tint="?unknown_attr_ref: 7f0300f9"/>
+        </item>
+    </selector>
+</inset>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_enabled="false"
+        android:state_checked="false"
+        android:color="?unknown_attr_ref: 7f03010c"
+        android:alpha="0x7f06018c"/>
+    <item
+        android:state_enabled="false"
+        android:state_checked="true"
+        android:color="?unknown_attr_ref: 7f030123"
+        android:alpha="0x7f060189"/>
+    <item
+        android:state_checked="true"
+        android:state_pressed="true"
+        android:color="?unknown_attr_ref: 7f030116"/>
+    <item
+        android:state_checked="true"
+        android:color="?unknown_attr_ref: 7f030103"/>
+    <item
+        android:state_pressed="true"
+        android:color="?unknown_attr_ref: 7f03010e"/>
+    <item android:color="?unknown_attr_ref: 7f030113"/>
+</selector>

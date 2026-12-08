@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#b0bec5">
+    <item>
+        <selector>
+            <item
+                android:state_pressed="true"
+                android:drawable="0x7f07009e"/>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="#ffffff"/>
+                    <corners android:radius="28dp"/>
+                </shape>
+            </item>
+        </selector>
+    </item>
+</ripple>
